@@ -51,7 +51,7 @@
 
             document.querySelector('.js-result').innerHTML = result ;
 
-            document.querySelector('.js-moves').innerHTML = `You<img src = "${playerMove}.png" class="move-icon"><img src="${computerMove}.png" class="move-icon">Computer` ;
+            document.querySelector('.js-moves').innerHTML = `You <img src = "${playerMove}.png" class="move-icon"><img src="${computerMove}.png" class="move-icon">Computer` ;
 
         }
 
